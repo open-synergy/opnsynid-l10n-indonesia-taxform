@@ -1377,6 +1377,14 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_l10n_id_taxform_faktur_pajak
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_enofa__note
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_faktur_pajak_keluaran__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_l10n_id_taxform_faktur_pajak
 #: model:ir.model.fields,field_description:ssi_l10n_id_taxform_faktur_pajak.field_create_faktur_pajak_keluaran__group_by_partner
 msgid "Group By Partner"
 msgstr ""
@@ -1945,6 +1953,17 @@ msgid "Partner"
 msgstr ""
 
 #. module: ssi_l10n_id_taxform_faktur_pajak
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_enofa__company_partner_id
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_faktur_pajak_keluaran__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_l10n_id_taxform_faktur_pajak
 #: model:ir.model.fields,field_description:ssi_l10n_id_taxform_faktur_pajak.field_create_faktur_pajak_keluaran__partner_ids
 msgid "Partners"
 msgstr ""
@@ -2455,6 +2474,20 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_faktur_pajak_keluaran__website_message_ids
 #: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_faktur_pajak_transaction_type__website_message_ids
 msgid "Website communication history"
+msgstr ""
+
+#. module: ssi_l10n_id_taxform_faktur_pajak
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_account_bank_statement_line__fp_keluaran_state
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_account_move__fp_keluaran_state
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_account_payment__fp_keluaran_state
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_enofa__state
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_faktur_pajak.field_faktur_pajak_keluaran__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_l10n_id_taxform_faktur_pajak

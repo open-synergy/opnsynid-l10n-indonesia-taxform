@@ -367,6 +367,13 @@ msgid "Form Type"
 msgstr ""
 
 #. module: ssi_l10n_id_taxform_bukti_potong_pph_f113301
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_bukti_potong_pph_f113301.field_l10n_id_bukti_potong_pph_f113301_out__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_l10n_id_taxform_bukti_potong_pph_f113301
 #: model:ir.model.fields,field_description:ssi_l10n_id_taxform_bukti_potong_pph_f113301.field_l10n_id_bukti_potong_pph_f113301_out__id
 #: model:ir.model.fields,field_description:ssi_l10n_id_taxform_bukti_potong_pph_f113301.field_l10n_id_bukti_potong_pph_f113301_out_line__id
 msgid "ID"
@@ -522,6 +529,16 @@ msgstr ""
 #. module: ssi_l10n_id_taxform_bukti_potong_pph_f113301
 #: model:ir.ui.menu,name:ssi_l10n_id_taxform_bukti_potong_pph_f113301.bukti_potong_pph_2126_out_menu
 msgid "PPh 21/26 Tidak Final (f.1.1.33.01) Out"
+msgstr ""
+
+#. module: ssi_l10n_id_taxform_bukti_potong_pph_f113301
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_bukti_potong_pph_f113301.field_l10n_id_bukti_potong_pph_f113301_out__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_l10n_id_taxform_bukti_potong_pph_f113301
@@ -742,4 +759,14 @@ msgid ""
 "Withheld tax amount, computed as ``dpp`` multiplied by ``rate`` — "
 "independent of ``tax_id``'s own percentage. ``tax_id`` is only used to "
 "resolve the debit/credit account for this line."
+msgstr ""
+
+#. module: ssi_l10n_id_taxform_bukti_potong_pph_f113301
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_bukti_potong_pph_f113301.field_l10n_id_bukti_potong_pph_f113301_out__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""

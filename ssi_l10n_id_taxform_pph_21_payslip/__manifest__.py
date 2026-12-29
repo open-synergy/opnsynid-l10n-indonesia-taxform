@@ -4,7 +4,7 @@
 # pylint: disable=locally-disabled, manifest-required-author
 {
     "name": "Indonesia's Taxform - PPh 21 Computation On Payslip",
-    "version": "14.0.1.3.0",
+    "version": "14.0.1.3.1",
     "category": "localization",
     "website": "https://simetri-sinergi.id",
     "author": "OpenSynergy Indonesia, PT. Simetri Sinergi Indonesia",

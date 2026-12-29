@@ -434,6 +434,13 @@ msgid "Form 1721-A1 PDF"
 msgstr ""
 
 #. module: ssi_l10n_id_taxform_bukti_potong_pph_1721_a1
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_bukti_potong_pph_1721_a1.field_l10n_id_bukti_potong_pph_1721_a1__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_l10n_id_taxform_bukti_potong_pph_1721_a1
 #: model:ir.model.fields,field_description:ssi_l10n_id_taxform_bukti_potong_pph_1721_a1.field_l10n_id_bukti_potong_pph_1721_a1__penghasilan_01
 msgid "GAJI/PENSIUN ATAU THT/JHT"
 msgstr ""
@@ -713,6 +720,16 @@ msgid "PTKP Kategori"
 msgstr ""
 
 #. module: ssi_l10n_id_taxform_bukti_potong_pph_1721_a1
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_bukti_potong_pph_1721_a1.field_l10n_id_bukti_potong_pph_1721_a1__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_l10n_id_taxform_bukti_potong_pph_1721_a1
 #: model:ir.model.fields,field_description:ssi_l10n_id_taxform_bukti_potong_pph_1721_a1.field_l10n_id_bukti_potong_pph_1721_a1__pemotong_pajak_id
 #: model_terms:ir.ui.view,arch_db:ssi_l10n_id_taxform_bukti_potong_pph_1721_a1.bukti_potong_pph_1721_a1_view_search
 msgid "Pemotong Pajak"
@@ -931,6 +948,16 @@ msgstr ""
 #. module: ssi_l10n_id_taxform_bukti_potong_pph_1721_a1
 #: model:ir.model.fields,help:ssi_l10n_id_taxform_bukti_potong_pph_1721_a1.field_l10n_id_bukti_potong_pph_1721_a1__website_message_ids
 msgid "Website communication history"
+msgstr ""
+
+#. module: ssi_l10n_id_taxform_bukti_potong_pph_1721_a1
+#: model:ir.model.fields,help:ssi_l10n_id_taxform_bukti_potong_pph_1721_a1.field_l10n_id_bukti_potong_pph_1721_a1__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_l10n_id_taxform_bukti_potong_pph_1721_a1

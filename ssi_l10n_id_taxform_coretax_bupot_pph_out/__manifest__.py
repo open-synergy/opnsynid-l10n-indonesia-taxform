@@ -4,7 +4,7 @@
 # pylint: disable=locally-disabled, manifest-required-author
 {
     "name": "Indonesia's Taxform - Coretax Bukti Potong PPh Out XML Export",
-    "version": "14.0.1.1.2",
+    "version": "14.0.1.1.3",
     "category": "localization",
     "website": "https://simetri-sinergi.id",
     "author": "OpenSynergy Indonesia, PT. Simetri Sinergi Indonesia",

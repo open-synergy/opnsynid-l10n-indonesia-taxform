@@ -144,6 +144,26 @@ msgid "Last Updated on"
 msgstr ""
 
 #. module: ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch
+#: code:addons/ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch/models/hr_payslip_batch.py:0
+msgid "NITKU (ID TKU)"
+msgstr "NITKU (Nomor Identitas Tempat Kegiatan Usaha)"
+
+#. module: ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch
+#: code:addons/ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch/models/hr_payslip_batch.py:0
+msgid "NPWP (Tax ID)"
+msgstr "NPWP (Nomor Pokok Wajib Pajak)"
+
+#. module: ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch
+#: code:addons/ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch/models/hr_payslip_batch.py:0
+msgid "NPWP/NIK (Tax ID) of the employee's private address"
+msgstr "NPWP/NIK alamat pribadi karyawan"
+
+#. module: ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch
+#: code:addons/ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch/models/hr_payslip_batch.py:0
+msgid "PTKP Category of the employee's private address"
+msgstr "Kategori PTKP alamat pribadi karyawan"
+
+#. module: ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch
 #: model:ir.model.fields,field_description:ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch.field_hr_payslip_batch_coretax_export__batch_id
 msgid "Payslip Batch"
 msgstr ""

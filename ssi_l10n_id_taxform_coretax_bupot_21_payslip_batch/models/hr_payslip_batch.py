@@ -57,7 +57,7 @@ Solution: Set the NPWP (Tax ID) and NITKU of the company partner
                 % (
                     self.id,
                     company.display_name,
-                    not tin and "NPWP (Tax ID)" or "NITKU (ID TKU)",
+                    not tin and _("NPWP (Tax ID)") or _("NITKU (ID TKU)"),
                 )
             )
             raise UserError(error_message)
@@ -85,9 +85,9 @@ Solution: Set the NPWP (Tax ID) and NITKU of the company partner
 
         problems = []
         if not tin:
-            problems.append("NPWP/NIK (Tax ID) of the employee's private address")
+            problems.append(_("NPWP/NIK (Tax ID) of the employee's private address"))
         if not ptkp_category:
-            problems.append("PTKP Category of the employee's private address")
+            problems.append(_("PTKP Category of the employee's private address"))
         if problems:
             error_message = (
                 _(

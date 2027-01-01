@@ -1,6 +1,6 @@
 # Create Bukti Potong PPh f.1.1.33.02 Out
 
-> **Module:** ssi_l10n_id_taxform_bukti_potong_pph_f113302_work_log
+> **Module:** `ssi_l10n_id_taxform_bukti_potong_pph_f113302_work_log`
 >
 > **Extends:** ssi_l10n_id_taxform_bukti_potong_pph_f113302 — model
 > `l10n_id.bukti_potong_pph_f113302_out`, aksi `01-create`

@@ -36,7 +36,7 @@
                     <field name="withholding_date" />
                 </xpath>
                 <xpath
-                    expr="//field[@name='line_ids']//tree/field[@name='amount_tax']"
+                    expr="//field[@name='line_ids']/tree/field[@name='amount_tax']"
                     position="after"
                 >
                     <field name="fasilitas_pajak_id" optional="hide" />
@@ -49,7 +49,7 @@
                     />
                 </xpath>
                 <xpath
-                    expr="//field[@name='line_ids']//form//group[@name='grp_main']"
+                    expr="//field[@name='line_ids']/form//group[@name='grp_main']"
                     position="after"
                 >
                     <group name="grp_coretax" string="Coretax" colspan="4" col="2">

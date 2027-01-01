@@ -37,13 +37,15 @@ class BuktiPotongPPhMixin(models.AbstractModel):
         tin = (partner.vat or "").strip()
         id_tku = (partner.nitku or "").strip()
         if not tin or not id_tku:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Generate Coretax Bukti Potong PPh Out XML
 Database ID: %s
 Problem: The withholder "%s" has no %s configured
 Solution: Set the NPWP (Tax ID) and NITKU of the withholder partner
 """
+                )
                 % (
                     self.id,
                     partner.display_name,
@@ -63,13 +65,15 @@ Solution: Set the NPWP (Tax ID) and NITKU of the withholder partner
         wajib_pajak = self.wajib_pajak_id
         tin = (wajib_pajak.vat or "").strip()
         if not tin:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Generate Coretax Bukti Potong PPh Out XML
 Database ID: %s
 Problem: Wajib pajak "%s" has no NPWP (Tax ID) configured
 Solution: Set the NPWP of the wajib pajak partner
 """
+                )
                 % (self.id, wajib_pajak.display_name)
             )
             raise UserError(error_message)
@@ -106,13 +110,15 @@ Solution: Set the NPWP of the wajib pajak partner
                 lines.append(line_data)
 
         if not lines:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Generate Coretax Bukti Potong PPh Out XML
 Database ID: %s
 Problem: No line in this bukti potong has PPh withheld (greater than zero)
 Solution: Add lines with a non-zero tax amount before exporting
 """
+                )
                 % (self.id,)
             )
             raise UserError(error_message)

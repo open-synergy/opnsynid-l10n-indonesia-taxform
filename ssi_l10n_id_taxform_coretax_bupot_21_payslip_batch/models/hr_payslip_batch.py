@@ -45,13 +45,15 @@ class HrPayslipBatch(models.Model):
         tin = (partner.vat or "").strip()
         id_tku = (partner.nitku or "").strip()
         if not tin or not id_tku:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Generate Coretax PPh 21 withholding XML
 Database ID: %s
 Problem: The withholder company "%s" has no %s configured
 Solution: Set the NPWP (Tax ID) and NITKU of the company partner
 """
+                )
                 % (
                     self.id,
                     company.display_name,
@@ -87,13 +89,15 @@ Solution: Set the NPWP (Tax ID) and NITKU of the company partner
         if not ptkp_category:
             problems.append("PTKP Category of the employee's private address")
         if problems:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Generate Coretax PPh 21 withholding XML
 Database ID: %s
 Problem: Employee "%s" is missing: %s
 Solution: Complete the data above before generating the XML
 """
+                )
                 % (self.id, employee.display_name, ", ".join(problems))
             )
             raise UserError(error_message)
@@ -130,14 +134,16 @@ Solution: Complete the data above before generating the XML
                 slips.append(slip)
 
         if not slips:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Generate Coretax PPh 21 withholding XML
 Database ID: %s
 Problem: No payslip in this batch has PPh 21 withheld (greater than zero)
 Solution: Select a salary rule that holds the withheld PPh 21 amount
 """
-                % (self.id)
+                )
+                % (self.id,)
             )
             raise UserError(error_message)
 

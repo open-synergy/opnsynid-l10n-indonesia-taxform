@@ -1,6 +1,6 @@
 # Export Coretax PPh 21 XML of Employee Payslip Batch
 
-> **Module:** ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch\
+> **Module:** `ssi_l10n_id_taxform_coretax_bupot_21_payslip_batch`\
 > **Model:** `hr.payslip_batch`\
 > **Extends:** ssi_hr_payroll_batch — model `hr.payslip_batch`\
 > **Menu:** Human Resource > Payroll > Payslip Batches\

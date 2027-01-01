@@ -662,8 +662,9 @@ class L10nIdBuktiPotongPphF113301OutLine(models.Model):
         """
         for line in self:
             if not line._check_rate_computation_method_condition():
-                error_message = _(
-                    """
+                error_message = (
+                    _(
+                        """
 Context: Set Rate Computation on a BP21 line
 Database ID: %s
 Problem: Automatic rate computation requires the selected Coretax Tax
@@ -673,6 +674,7 @@ none is set
 Solution: Select Manual and enter the rate by hand, or choose a tax
 object code with a Tariff Type set
 """
+                    )
                     % (line.id,)
                 )
                 raise ValidationError(error_message)

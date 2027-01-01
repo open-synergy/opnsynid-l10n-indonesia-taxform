@@ -40,8 +40,9 @@ class ReportSsiL10nIdTaxformCoretaxBupotPphF113301Xml(models.AbstractModel):
         bukpot = self.env["l10n_id.bukti_potong_pph_f113301_out"].browse(docids)
         bukpot.ensure_one()
         if bukpot.state not in ("open", "done"):
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Print Coretax BP21 (f.1.1.33.01) XML
 Database ID: %s
 Problem: This document is not yet In Progress or Done (current
@@ -49,6 +50,7 @@ status: %s)
 Solution: Confirm and approve the document until it is In Progress
 before printing the Coretax XML
 """
+                )
                 % (bukpot.id, bukpot.state)
             )
             raise UserError(error_message)

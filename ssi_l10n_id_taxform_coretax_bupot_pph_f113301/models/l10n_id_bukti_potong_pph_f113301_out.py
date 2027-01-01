@@ -225,13 +225,15 @@ class L10nIdBuktiPotongPphF113301Out(models.Model):
             missing = (
                 not self.ptkp_category_id and "PTKP Category" or "Withholding Date"
             )
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Generate Coretax BP21 (f.1.1.33.01) Out XML
 Database ID: %s
 Problem: This document has no %s configured
 Solution: Set the PTKP Category and Withholding Date before exporting
 """
+                )
                 % (self.id, missing)
             )
             raise UserError(error_message)
